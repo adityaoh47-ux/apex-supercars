@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -6,14 +5,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A supercar enthusiast guide to performance, engineering, global pricing and responsible modifications.">
-  <title>APEX — Supercar Intelligence</title><link rel="icon" type="image/png" href="favicon.png">
-
+  <title>APEX — Supercar Intelligence</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta property="og:site_name" content="APEX — Supercar Intelligence">
+  <script type="application/ld+json">
+  {
+    "@context": "[https://schema.org](https://schema.org)",
+    "@type": "WebSite",
+    "name": "APEX — Supercar Intelligence",
+    "url": "[https://adityaoh47-ux.github.io/apex-supercars/](https://adityaoh47-ux.github.io/apex-supercars/)"
+  }
+  </script>
   <!-- Load Inter Font from Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap)" rel="stylesheet">
   <!-- Load Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -114,7 +122,8 @@
       opacity: 1;
       pointer-events: auto;
     }
-    /* Ambient showroom animation for Garage car cards */
+
+    /* Ambient showroom animation for Garage & Engineering cards */
     @keyframes carCardGlow {
       0%, 100% {
         border-color: rgba(215, 255, 63, 0.35);
@@ -164,14 +173,11 @@
     .supercar-bg {
       background-color: #080b10 !important;
       background-image:
-        /* Ambient showroom spotlights */
         radial-gradient(ellipse 80% 50% at 15% 15%, rgba(215, 255, 63, 0.14), transparent 60%),
         radial-gradient(ellipse 65% 45% at 85% 45%, rgba(34, 211, 238, 0.12), transparent 60%),
         radial-gradient(ellipse 70% 50% at 25% 85%, rgba(56, 189, 248, 0.1), transparent 60%),
-        /* Faint telemetry blueprint grid */
         linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-        /* Subtle diagonal carbon fiber weave */
         repeating-linear-gradient(
           45deg,
           rgba(255, 255, 255, 0.028) 0px,
@@ -203,11 +209,11 @@
   <!-- Sticky Navigation Header -->
   <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-line">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <nav class="h-18 sm:h-[72px] flex items-center justify-between gap-4">
+      <nav class="h-16 sm:h-[72px] flex items-center justify-between gap-4">
         <a href="#" class="text-xl sm:text-2xl font-black tracking-[0.18em] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent rounded">
           APEX<span class="text-limeaccent">.</span>
         </a>
-        <div class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm text-muted font-medium">
+        <div class="flex items-center gap-3 sm:gap-7 text-xs sm:text-sm text-muted font-medium">
           <a href="#garage" class="nav-bubble-link garage-outline text-limeaccent font-semibold hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">Garage</a>
           <a href="#engineering" class="nav-bubble-link hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent rounded px-1 py-0.5">Engineering</a>
           <a href="#prices" class="nav-bubble-link hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent rounded px-1 py-0.5">Prices</a>
@@ -220,10 +226,9 @@
   <main>
     <!-- Hero Section -->
     <section class="relative min-h-[540px] sm:min-h-[600px] flex items-center overflow-hidden border-b border-line">
-      <!-- Background Image with Gradient Overlay -->
       <div class="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85"
+          src="[https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85](https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85)"
           alt="Dark performance sports car silhouette"
           class="w-full h-full object-cover object-center"
           onerror="this.style.display='none'"
@@ -271,7 +276,7 @@
           </p>
         </div>
 
-        <!-- Multi-tag Filter Controls with Accessibility -->
+        <!-- Multi-tag Filter Controls -->
         <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div class="filters flex flex-wrap gap-2" role="group" aria-label="Filter cars by powertrain">
             <button type="button" data-filter="all" aria-pressed="true" class="filter-btn active px-4 py-2.5 rounded-lg text-sm font-semibold border border-limeaccent text-limeaccent bg-panel transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
@@ -290,7 +295,6 @@
               Flat-6
             </button>
           </div>
-
           <div id="filterCount" class="text-xs text-muted font-medium">
             Showing 6 of 6 cars
           </div>
@@ -302,11 +306,11 @@
           <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 0s;" data-id="sf90" data-type="hybrid v8">
             <div class="relative h-52 bg-gradient-to-br from-[#2a0808] via-[#1a1f29] to-[#0c1118] overflow-hidden">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ferrari_SF90_Stradale_-_53080399147.jpg?width=900"
+                src="[https://commons.wikimedia.org/wiki/Special:FilePath/Ferrari_SF90_Stradale_-_53080399147.jpg?width=900](https://commons.wikimedia.org/wiki/Special:FilePath/Ferrari_SF90_Stradale_-_53080399147.jpg?width=900)"
                 alt="Ferrari SF90 Stradale"
                 loading="lazy"
                 class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                onerror="this.onerror=null; this.src='https://placehold.co/900x520/240b0e/ff5c52?text=Ferrari+SF90+Stradale+%E2%80%A2+986+HP';"
+                onerror="this.onerror=null; this.src='[https://placehold.co/900x520/240b0e/ff5c52?text=Ferrari+SF90+Stradale+%E2%80%A2+986+HP](https://placehold.co/900x520/240b0e/ff5c52?text=Ferrari+SF90+Stradale+%E2%80%A2+986+HP)';"
               />
               <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
                 Hybrid · V8 · AWD
@@ -315,22 +319,11 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="text-xl font-bold mb-1.5">Ferrari SF90 Stradale</h3>
               <p class="text-muted text-sm mb-5 flex-1">A plug-in hybrid supercar pairing a twin-turbo V8 with three electric motors.</p>
-
               <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">986 hp</b>
-                  <small class="text-[11px] text-muted">Combined</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b>
-                  <small class="text-[11px] text-muted">Engine</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b>
-                  <small class="text-[11px] text-muted">0–100 km/h</small>
-                </div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">986 hp</b><small class="text-[11px] text-muted">Combined</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-
               <button type="button" data-compare-id="sf90" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
                 + Add to Compare
               </button>
@@ -341,11 +334,11 @@
           <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 0.7s;" data-id="revuelto" data-type="hybrid v12">
             <div class="relative h-52 bg-[#202a35] overflow-hidden">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Lamborghini_Revuelto.jpg?width=900"
+                src="[https://commons.wikimedia.org/wiki/Special:FilePath/Lamborghini_Revuelto.jpg?width=900](https://commons.wikimedia.org/wiki/Special:FilePath/Lamborghini_Revuelto.jpg?width=900)"
                 alt="Lamborghini Revuelto"
                 loading="lazy"
                 class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                onerror="this.src='https://placehold.co/900x520/151e29/d7ff3f?text=Lamborghini+Revuelto'"
+                onerror="this.src='[https://placehold.co/900x520/151e29/d7ff3f?text=Lamborghini+Revuelto](https://placehold.co/900x520/151e29/d7ff3f?text=Lamborghini+Revuelto)'"
               />
               <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
                 Hybrid · V12 · AWD
@@ -354,22 +347,11 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="text-xl font-bold mb-1.5">Lamborghini Revuelto</h3>
               <p class="text-muted text-sm mb-5 flex-1">A naturally aspirated V12 supported by three electric motors and hybrid all-wheel drive.</p>
-
               <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">1,001 hp</b>
-                  <small class="text-[11px] text-muted">Combined</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">6.5L V12</b>
-                  <small class="text-[11px] text-muted">Engine</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b>
-                  <small class="text-[11px] text-muted">0–100 km/h</small>
-                </div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">1,001 hp</b><small class="text-[11px] text-muted">Combined</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">6.5L V12</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-
               <button type="button" data-compare-id="revuelto" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
                 + Add to Compare
               </button>
@@ -380,11 +362,11 @@
           <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 1.4s;" data-id="750s" data-type="v8">
             <div class="relative h-52 bg-[#202a35] overflow-hidden">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/McLaren_750S.jpg?width=900"
+                src="[https://commons.wikimedia.org/wiki/Special:FilePath/McLaren_750S.jpg?width=900](https://commons.wikimedia.org/wiki/Special:FilePath/McLaren_750S.jpg?width=900)"
                 alt="McLaren 750S"
                 loading="lazy"
                 class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                onerror="this.src='https://placehold.co/900x520/151e29/d7ff3f?text=McLaren+750S'"
+                onerror="this.src='[https://placehold.co/900x520/151e29/d7ff3f?text=McLaren+750S](https://placehold.co/900x520/151e29/d7ff3f?text=McLaren+750S)'"
               />
               <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
                 V8 · RWD
@@ -393,22 +375,11 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="text-xl font-bold mb-1.5">McLaren 750S</h3>
               <p class="text-muted text-sm mb-5 flex-1">A lightweight, twin-turbo V8 machine focused on sharp responses and track capability.</p>
-
               <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">740 hp</b>
-                  <small class="text-[11px] text-muted">Power</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b>
-                  <small class="text-[11px] text-muted">Engine</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">2.8 s*</b>
-                  <small class="text-[11px] text-muted">0–100 km/h</small>
-                </div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">740 hp</b><small class="text-[11px] text-muted">Power</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">2.8 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-
               <button type="button" data-compare-id="750s" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
                 + Add to Compare
               </button>
@@ -419,11 +390,11 @@
           <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 2.1s;" data-id="gt3rs" data-type="flat6">
             <div class="relative h-52 bg-[#202a35] overflow-hidden">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_992_GT3_RS.jpg?width=900"
+                src="[https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_992_GT3_RS.jpg?width=900](https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_992_GT3_RS.jpg?width=900)"
                 alt="Porsche 911 GT3 RS"
                 loading="lazy"
                 class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                onerror="this.src='https://placehold.co/900x520/151e29/d7ff3f?text=Porsche+911+GT3+RS'"
+                onerror="this.src='[https://placehold.co/900x520/151e29/d7ff3f?text=Porsche+911+GT3+RS](https://placehold.co/900x520/151e29/d7ff3f?text=Porsche+911+GT3+RS)'"
               />
               <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
                 Flat-6 · RWD
@@ -432,22 +403,11 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="text-xl font-bold mb-1.5">Porsche 911 GT3 RS</h3>
               <p class="text-muted text-sm mb-5 flex-1">A track-honed, naturally aspirated machine built around extreme active aerodynamics and precision.</p>
-
               <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">518 hp</b>
-                  <small class="text-[11px] text-muted">Power</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">4.0L F6</b>
-                  <small class="text-[11px] text-muted">Engine</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">3.2 s*</b>
-                  <small class="text-[11px] text-muted">0–100 km/h</small>
-                </div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">518 hp</b><small class="text-[11px] text-muted">Power</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L F6</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">3.2 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-
               <button type="button" data-compare-id="gt3rs" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
                 + Add to Compare
               </button>
@@ -458,11 +418,11 @@
           <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 2.8s;" data-id="valkyrie" data-type="hybrid v12">
             <div class="relative h-52 bg-[#202a35] overflow-hidden">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Aston_Martin_Valkyrie.jpg?width=900"
+                src="[https://commons.wikimedia.org/wiki/Special:FilePath/Aston_Martin_Valkyrie.jpg?width=900](https://commons.wikimedia.org/wiki/Special:FilePath/Aston_Martin_Valkyrie.jpg?width=900)"
                 alt="Aston Martin Valkyrie"
                 loading="lazy"
                 class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                onerror="this.src='https://placehold.co/900x520/151e29/d7ff3f?text=Aston+Martin+Valkyrie'"
+                onerror="this.src='[https://placehold.co/900x520/151e29/d7ff3f?text=Aston+Martin+Valkyrie](https://placehold.co/900x520/151e29/d7ff3f?text=Aston+Martin+Valkyrie)'"
               />
               <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
                 Hybrid · V12 · RWD
@@ -471,22 +431,11 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="text-xl font-bold mb-1.5">Aston Martin Valkyrie</h3>
               <p class="text-muted text-sm mb-5 flex-1">A Formula 1-inspired hypercar featuring a screaming Cosworth V12 and radical ground-effect aero.</p>
-
               <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">1,160 hp</b>
-                  <small class="text-[11px] text-muted">Combined</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">6.5L V12</b>
-                  <small class="text-[11px] text-muted">Engine</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b>
-                  <small class="text-[11px] text-muted">0–100 km/h</small>
-                </div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">1,160 hp</b><small class="text-[11px] text-muted">Combined</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">6.5L V12</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-
               <button type="button" data-compare-id="valkyrie" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
                 + Add to Compare
               </button>
@@ -497,11 +446,11 @@
           <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 3.5s;" data-id="jesko" data-type="v8">
             <div class="relative h-52 bg-[#202a35] overflow-hidden">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Koenigsegg_Jesko.jpg?width=900"
+                src="[https://commons.wikimedia.org/wiki/Special:FilePath/Koenigsegg_Jesko.jpg?width=900](https://commons.wikimedia.org/wiki/Special:FilePath/Koenigsegg_Jesko.jpg?width=900)"
                 alt="Koenigsegg Jesko"
                 loading="lazy"
                 class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                onerror="this.src='https://placehold.co/900x520/151e29/d7ff3f?text=Koenigsegg+Jesko'"
+                onerror="this.src='[https://placehold.co/900x520/151e29/d7ff3f?text=Koenigsegg+Jesko](https://placehold.co/900x520/151e29/d7ff3f?text=Koenigsegg+Jesko)'"
               />
               <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
                 V8 · RWD
@@ -510,22 +459,11 @@
             <div class="p-5 flex-1 flex flex-col">
               <h3 class="text-xl font-bold mb-1.5">Koenigsegg Jesko</h3>
               <p class="text-muted text-sm mb-5 flex-1">A Swedish megacar pairing a twin-turbo V8 with a revolutionary 9-speed Light Speed Transmission.</p>
-
               <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">1,280 hp</b>
-                  <small class="text-[11px] text-muted">On petrol</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">5.0L V8</b>
-                  <small class="text-[11px] text-muted">Engine</small>
-                </div>
-                <div>
-                  <b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b>
-                  <small class="text-[11px] text-muted">0–100 km/h</small>
-                </div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">1,280 hp</b><small class="text-[11px] text-muted">On petrol</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">5.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-
               <button type="button" data-compare-id="jesko" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
                 + Add to Compare
               </button>
@@ -553,7 +491,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="bg-panel border border-line rounded-xl p-6 sm:p-7">
+          <div class="car-card-alive bg-panel border border-limeaccent/40 rounded-xl p-6 sm:p-7 transition-all duration-300 ease-out" style="animation-delay: 0s;">
             <h3 class="text-xl font-bold mb-4">What the numbers mean</h3>
             <table class="w-full text-sm">
               <tbody>
@@ -567,7 +505,7 @@
             </table>
           </div>
 
-          <div class="bg-panel border border-line rounded-xl p-6 sm:p-7">
+          <div class="car-card-alive bg-panel border border-limeaccent/40 rounded-xl p-6 sm:p-7 transition-all duration-300 ease-out" style="animation-delay: 0.7s;">
             <h3 class="text-xl font-bold mb-4">Why supercars are fast</h3>
             <ul class="space-y-3.5 text-sm text-muted">
               <li><b class="text-[#f4f7fb]">Power-to-weight:</b> strong output paired with low mass.</li>
@@ -596,7 +534,6 @@
 
         <div class="flex flex-wrap items-center gap-3 mb-6">
           <label for="modelSelectBtn" class="text-sm font-semibold text-muted">Choose car:</label>
-          <!-- Phone-style Trigger Button -->
           <button
             id="modelSelectBtn"
             type="button"
@@ -612,7 +549,6 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
             </svg>
           </button>
-          <!-- Hidden native select kept for accessibility/state -->
           <select id="modelSelect" class="sr-only" tabindex="-1" aria-hidden="true">
             <option value="sf90">Ferrari SF90 Stradale</option>
             <option value="revuelto">Lamborghini Revuelto</option>
@@ -695,8 +631,7 @@
           </div>
         </div>
 
-      
-        <div class="mt-6 border        <div class="mt-6 border-l-[3px] border-limeaccent bg-[#141c23] p-4 sm:p-5 rounded-r-lg text-sm text-[#c5d0dc]">
+        <div class="mt-6 border-l-[3px] border-limeaccent bg-[#141c23] p-4 sm:p-5 rounded-r-lg text-sm text-[#c5d0dc]">
           <b class="text-[#f4f7fb]">Important Notice:</b> Modifications must comply with local traffic laws, emissions rules, and manufacturer warranty terms. Always consult a qualified specialist before altering safety or powertrain components.
         </div>
       </div>
@@ -707,20 +642,399 @@
     <p>APEX — Supercar Intelligence · Built by Aditya</p>
   </footer>
 
+  <!-- Phone-style Car Picker Modal for Global Price View -->
+  <div id="phonePickerBackdrop" class="phone-picker-backdrop fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-obsidian/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="pickerTitle">
+    <div class="bg-panel border border-limeaccent/50 rounded-2xl max-w-sm w-full p-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-line pb-3 mb-3">
+        <h3 id="pickerTitle" class="text-sm font-black tracking-widest uppercase text-limeaccent">Select Supercar</h3>
+        <button id="closePhonePicker" type="button" class="text-muted hover:text-limeaccent text-xs font-bold px-2 py-1 rounded border border-line hover:border-limeaccent transition-colors">Close ✕</button>
+      </div>
+      <div id="phonePickerList" class="space-y-1.5" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Compare Modal -->
+  <div id="compareModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="bg-panel border border-limeaccent/50 rounded-2xl max-w-4xl w-full max-h-[85vh] overflow-y-auto p-6 shadow-2xl">
+      <div class="flex items-center justify-between gap-4 mb-5 border-b border-line pb-4">
+        <h3 id="compareTitle" class="text-2xl font-black tracking-tight">SIDE-BY-SIDE <span class="text-limeaccent">COMPARE</span></h3>
+        <button id="closeCompareModal" type="button" class="text-muted hover:text-limeaccent font-bold text-sm px-3 py-1 rounded border border-line hover:border-limeaccent transition-colors">
+          Close ✕
+        </button>
+      </div>
+      <div id="compareTableContainer" class="overflow-x-auto"></div>
+    </div>
+  </div>
+
+  <!-- Floating Compare Bar -->
+  <div id="compareBar" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 hidden items-center gap-4 bg-panel/95 backdrop-blur-md border border-limeaccent/60 px-5 py-3 rounded-xl shadow-[0_0_25px_rgba(215,255,63,0.2)]">
+    <span id="compareBarText" class="text-sm font-bold text-[#f4f7fb]">0 / 3 selected</span>
+    <button id="openCompareBtn" type="button" class="bg-limeaccent text-[#10150a] px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-wider hover:bg-[#e2ff66] transition-colors">
+      Compare Now
+    </button>
+    <button id="clearCompareBtn" type="button" class="text-xs text-muted hover:text-white font-semibold">
+      Clear
+    </button>
+  </div>
+
   <script>
-    document.querySelectorAll('header nav .nav-bubble-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        document.querySelectorAll('header nav .nav-bubble-link').forEach((item) => {
-          item.classList.remove('garage-outline', 'text-limeaccent', 'font-semibold');
+    (() => {
+      // 1. Nav bubble burst + moving glowing rounded rectangle
+      const navLinks = document.querySelectorAll('header nav .nav-bubble-link');
+
+      function spawnBubbleBurst(x, y) {
+        const count = 10;
+        for (let i = 0; i < count; i++) {
+          const bubble = document.createElement('span');
+          bubble.className = 'nav-bubble';
+          const size = 6 + Math.random() * 8;
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+          const distance = 22 + Math.random() * 28;
+          bubble.style.width = `${size}px`;
+          bubble.style.height = `${size}px`;
+          bubble.style.left = `${x}px`;
+          bubble.style.top = `${y}px`;
+          bubble.style.setProperty('--tx', `${Math.cos(angle) * distance}px`);
+          bubble.style.setProperty('--ty', `${Math.sin(angle) * distance}px`);
+          document.body.appendChild(bubble);
+          bubble.addEventListener('animationend', () => bubble.remove());
+        }
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          navLinks.forEach((item) => {
+            item.classList.remove('garage-outline', 'text-limeaccent', 'font-semibold');
+          });
+          link.classList.add('garage-outline', 'text-limeaccent', 'font-semibold');
+          link.style.animation = 'none';
+          void link.offsetWidth;
+          link.style.animation = '';
+
+          const rect = link.getBoundingClientRect();
+          const clickX = e.clientX || rect.left + rect.width / 2;
+          const clickY = e.clientY || rect.top + rect.height / 2;
+          spawnBubbleBurst(clickX, clickY);
         });
-        link.classList.add('garage-outline', 'text-limeaccent', 'font-semibold');
-        link.style.animation = 'none';
-        link.offsetHeight;
-        link.style.animation = '';
       });
-    });
+
+      // 2. Car data (Compare + Global Price View)
+      const carsData = {
+        sf90: {
+          name: 'Ferrari SF90 Stradale',
+          type: 'Hybrid · V8 · AWD',
+          hp: '986 hp',
+          engine: '4.0L Twin-Turbo V8',
+          zero100: '2.5 s*',
+          prices: [
+            { region: 'USA', value: '~$525k – $600k', note: 'Before options & dealer fees' },
+            { region: 'UK / Europe', value: '~£400k – £460k', note: 'Illustrative base range' },
+            { region: 'UAE', value: '~AED 1.9M – 2.2M', note: 'Market & spec dependent' },
+            { region: 'India', value: '~₹7.5 Cr – ₹9.0 Cr', note: 'Ex-showroom / import estimate' }
+          ]
+        },
+        revuelto: {
+          name: 'Lamborghini Revuelto',
+          type: 'Hybrid · V12 · AWD',
+          hp: '1,001 hp',
+          engine: '6.5L NA V12',
+          zero100: '2.5 s*',
+          prices: [
+            { region: 'USA', value: '~$608k – $700k', note: 'Before options & dealer fees' },
+            { region: 'UK / Europe', value: '~£450k – £520k', note: 'Illustrative base range' },
+            { region: 'UAE', value: '~AED 2.2M – 2.6M', note: 'Market & spec dependent' },
+            { region: 'India', value: '~₹8.9 Cr – ₹10.5 Cr', note: 'Ex-showroom / import estimate' }
+          ]
+        },
+        '750s': {
+          name: 'McLaren 750S',
+          type: 'V8 · RWD',
+          hp: '740 hp',
+          engine: '4.0L Twin-Turbo V8',
+          zero100: '2.8 s*',
+          prices: [
+            { region: 'USA', value: '~$325k – $380k', note: 'Before options & dealer fees' },
+            { region: 'UK / Europe', value: '~£240k – £285k', note: 'Illustrative base range' },
+            { region: 'UAE', value: '~AED 1.2M – 1.45M', note: 'Market & spec dependent' },
+            { region: 'India', value: '~₹5.9 Cr – ₹6.9 Cr', note: 'Ex-showroom / import estimate' }
+          ]
+        },
+        gt3rs: {
+          name: 'Porsche 911 GT3 RS',
+          type: 'Flat-6 · RWD',
+          hp: '518 hp',
+          engine: '4.0L NA Flat-6',
+          zero100: '3.2 s*',
+          prices: [
+            { region: 'USA', value: '~$241k – $310k', note: 'MSRP vs Weissach & markups' },
+            { region: 'UK / Europe', value: '~£192k – £245k', note: 'Illustrative base range' },
+            { region: 'UAE', value: '~AED 950k – 1.25M', note: 'Market & spec dependent' },
+            { region: 'India', value: '~₹3.5 Cr – ₹4.2 Cr', note: 'Ex-showroom estimate' }
+          ]
+        },
+        valkyrie: {
+          name: 'Aston Martin Valkyrie',
+          type: 'Hybrid · V12 · RWD',
+          hp: '1,160 hp',
+          engine: '6.5L NA V12',
+          zero100: '2.5 s*',
+          prices: [
+            { region: 'USA', value: '~$3.0M – $3.5M', note: 'Limited production allocation' },
+            { region: 'UK / Europe', value: '~£2.5M – £3.0M', note: 'Collector market varies widely' },
+            { region: 'UAE', value: '~AED 11M – 13.5M', note: 'Auction / private sale range' },
+            { region: 'India', value: '~₹30 Cr+ (est.)', note: 'If privately imported w/ duties' }
+          ]
+        },
+        jesko: {
+          name: 'Koenigsegg Jesko',
+          type: 'V8 · RWD',
+          hp: '1,280 hp',
+          engine: '5.0L Twin-Turbo V8',
+          zero100: '2.5 s*',
+          prices: [
+            { region: 'USA', value: '~$3.0M – $3.5M', note: 'Attack / Absolut spec dependent' },
+            { region: 'UK / Europe', value: '~£2.4M – £2.9M', note: 'Illustrative base range' },
+            { region: 'UAE', value: '~AED 11M – 13M', note: 'Collector allocation range' },
+            { region: 'India', value: '~₹30 Cr+ (est.)', note: 'If privately imported w/ duties' }
+          ]
+        }
+      };
+
+      // 3. Powertrain filters
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const carCards = document.querySelectorAll('#carsGrid .car');
+      const filterCount = document.getElementById('filterCount');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          filterButtons.forEach((b) => {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('active', 'border-limeaccent', 'text-limeaccent');
+            b.classList.add('border-line', 'text-[#f4f7fb]');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.add('active', 'border-limeaccent', 'text-limeaccent');
+          btn.classList.remove('border-line', 'text-[#f4f7fb]');
+
+          let visible = 0;
+          carCards.forEach((card) => {
+            const types = (card.dataset.type || '').split(/\s+/);
+            if (filter === 'all' || types.includes(filter)) {
+              card.style.display = 'flex';
+              visible++;
+            } else {
+              card.style.display = 'none';
+            }
+          });
+          if (filterCount) {
+            filterCount.textContent = `Showing ${visible} of ${carCards.length} cars`;
+          }
+        });
+      });
+
+      // 4. Add to Compare + Modal
+      let selectedCars = [];
+      const compareBar = document.getElementById('compareBar');
+      const compareBarText = document.getElementById('compareBarText');
+      const compareModal = document.getElementById('compareModal');
+      const compareTableContainer = document.getElementById('compareTableContainer');
+      const openCompareBtn = document.getElementById('openCompareBtn');
+      const heroCompareBtn = document.getElementById('heroCompareBtn');
+      const closeCompareModalBtn = document.getElementById('closeCompareModal');
+      const clearCompareBtn = document.getElementById('clearCompareBtn');
+
+      function updateCompareUI() {
+        document.querySelectorAll('.compare-toggle').forEach((btn) => {
+          const id = btn.dataset.compareId;
+          const isSelected = selectedCars.includes(id);
+          btn.setAttribute('aria-pressed', String(isSelected));
+          if (isSelected) {
+            btn.textContent = '✓ Added to Compare';
+            btn.classList.add('border-limeaccent', 'text-limeaccent');
+            btn.classList.remove('border-line', 'text-[#f4f7fb]');
+          } else {
+            btn.textContent = '+ Add to Compare';
+            btn.classList.remove('border-limeaccent', 'text-limeaccent');
+            btn.classList.add('border-line', 'text-[#f4f7fb]');
+          }
+        });
+
+        if (selectedCars.length > 0) {
+          compareBar.classList.remove('hidden');
+          compareBar.classList.add('flex');
+          compareBarText.textContent = `${selectedCars.length} / 3 selected`;
+        } else {
+          compareBar.classList.add('hidden');
+          compareBar.classList.remove('flex');
+        }
+      }
+
+      document.querySelectorAll('.compare-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.compareId;
+          if (!carsData[id]) return;
+          if (selectedCars.includes(id)) {
+            selectedCars = selectedCars.filter((item) => item !== id);
+          } else {
+            if (selectedCars.length >= 3) {
+              alert('You can compare up to 3 cars at a time.');
+              return;
+            }
+            selectedCars.push(id);
+          }
+          updateCompareUI();
+        });
+      });
+
+      function openCompareModal() {
+        if (selectedCars.length < 2) {
+          alert('Select at least 2 cars from The Garage to compare them side by side.');
+          return;
+        }
+        const rows = [
+          { label: 'Powertrain', key: 'type' },
+          { label: 'Horsepower', key: 'hp' },
+          { label: 'Engine', key: 'engine' },
+          { label: '0–100 km/h', key: 'zero100' }
+        ];
+
+        let html = '<table class="w-full text-sm text-left border-collapse">';
+        html += '<thead><tr class="border-b border-line"><th class="py-3 pr-4 text-muted">Spec</th>';
+        selectedCars.forEach((id) => {
+          html += `<th class="py-3 px-4 font-black text-limeaccent">${carsData[id].name}</th>`;
+        });
+        html += '</tr></thead><tbody>';
+
+        rows.forEach((row) => {
+          html += `<tr class="border-b border-line"><td class="py-3 pr-4 text-muted font-medium">${row.label}</td>`;
+          selectedCars.forEach((id) => {
+            html += `<td class="py-3 px-4 font-bold text-[#f4f7fb]">${carsData[id][row.key]}</td>`;
+          });
+          html += '</tr>';
+        });
+        html += '</tbody></table>';
+
+        compareTableContainer.innerHTML = html;
+        compareModal.classList.remove('hidden');
+        compareModal.classList.add('flex');
+      }
+
+      if (openCompareBtn) openCompareBtn.addEventListener('click', openCompareModal);
+      if (heroCompareBtn) heroCompareBtn.addEventListener('click', openCompareModal);
+      if (closeCompareModalBtn) {
+        closeCompareModalBtn.addEventListener('click', () => {
+          compareModal.classList.add('hidden');
+          compareModal.classList.remove('flex');
+        });
+      }
+      if (compareModal) {
+        compareModal.addEventListener('click', (e) => {
+          if (e.target === compareModal) {
+            compareModal.classList.add('hidden');
+            compareModal.classList.remove('flex');
+          }
+        });
+      }
+      if (clearCompareBtn) {
+        clearCompareBtn.addEventListener('click', () => {
+          selectedCars = [];
+          updateCompareUI();
+        });
+      }
+
+      // 5. Global Price View + Phone-style picker
+      const modelSelect = document.getElementById('modelSelect');
+      const modelSelectBtn = document.getElementById('modelSelectBtn');
+      const modelSelectLabel = document.getElementById('modelSelectLabel');
+      const modelSelectChevron = document.getElementById('modelSelectChevron');
+      const priceGrid = document.getElementById('priceGrid');
+      const phonePickerBackdrop = document.getElementById('phonePickerBackdrop');
+      const phonePickerList = document.getElementById('phonePickerList');
+      const closePhonePickerBtn = document.getElementById('closePhonePicker');
+
+      function renderPrices(carId) {
+        const car = carsData[carId];
+        if (!car || !priceGrid) return;
+        if (modelSelectLabel) modelSelectLabel.textContent = car.name;
+        if (modelSelect) modelSelect.value = carId;
+
+        priceGrid.innerHTML = car.prices
+          .map(
+            (p, idx) => `
+              <div class="price-card-enter bg-panel border border-line rounded-xl p-5 hover:border-limeaccent/60 transition-colors" style="animation-delay: ${idx * 60}ms;">
+                <div class="text-[11px] font-extrabold tracking-widest uppercase text-limeaccent mb-1">${p.region}</div>
+                <div class="text-xl font-black text-[#f4f7fb] mb-1">${p.value}</div>
+                <div class="text-xs text-muted">${p.note}</div>
+              </div>
+            `
+          )
+          .join('');
+      }
+
+      function populatePicker(activeId) {
+        if (!phonePickerList) return;
+        phonePickerList.innerHTML = Object.entries(carsData)
+          .map(([id, car]) => {
+            const active = id === activeId;
+            return `
+              <button type="button" data-pick-id="${id}" role="option" aria-selected="${active}"
+                class="w-full text-left px-4 py-3 rounded-xl text-sm font-bold flex items-center justify-between transition-colors ${
+                  active
+                    ? 'bg-limeaccent/15 text-limeaccent border border-limeaccent/60'
+                    : 'bg-panel2 text-[#f4f7fb] border border-transparent hover:border-line'
+                }">
+                <span>${car.name}</span>
+                ${active ? '<span class="text-xs">✓</span>' : ''}
+              </button>
+            `;
+          })
+          .join('');
+
+        phonePickerList.querySelectorAll('button[data-pick-id]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            renderPrices(btn.dataset.pickId);
+            closePicker();
+          });
+        });
+      }
+
+      function openPicker() {
+        const currentId = modelSelect ? modelSelect.value : 'sf90';
+        populatePicker(currentId);
+        phonePickerBackdrop.classList.add('open');
+        modelSelectBtn.setAttribute('aria-expanded', 'true');
+        if (modelSelectChevron) modelSelectChevron.classList.add('rotate-180');
+      }
+
+      function closePicker() {
+        phonePickerBackdrop.classList.remove('open');
+        modelSelectBtn.setAttribute('aria-expanded', 'false');
+        if (modelSelectChevron) modelSelectChevron.classList.remove('rotate-180');
+      }
+
+      if (modelSelectBtn && phonePickerBackdrop) {
+        modelSelectBtn.addEventListener('click', openPicker);
+        if (closePhonePickerBtn) closePhonePickerBtn.addEventListener('click', closePicker);
+        phonePickerBackdrop.addEventListener('click', (e) => {
+          if (e.target === phonePickerBackdrop) closePicker();
+        });
+      }
+
+      // Close modals on Escape key
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (phonePickerBackdrop && phonePickerBackdrop.classList.contains('open')) closePicker();
+          if (compareModal && !compareModal.classList.contains('hidden')) {
+            compareModal.classList.add('hidden');
+            compareModal.classList.remove('flex');
+          }
+        }
+      });
+
+      // Initialize Global Price View on page load
+      renderPrices(modelSelect ? modelSelect.value : 'sf90');
+    })();
   </script>
 </body>
 </html>
-
-        
