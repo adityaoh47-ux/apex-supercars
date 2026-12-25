@@ -695,4 +695,32 @@
           </div>
         </div>
 
-        <div class="mt-6 border
+      
+        <div class="mt-6 border        <div class="mt-6 border-l-[3px] border-limeaccent bg-[#141c23] p-4 sm:p-5 rounded-r-lg text-sm text-[#c5d0dc]">
+          <b class="text-[#f4f7fb]">Important Notice:</b> Modifications must comply with local traffic laws, emissions rules, and manufacturer warranty terms. Always consult a qualified specialist before altering safety or powertrain components.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-obsidian border-t border-line py-8 text-center text-xs text-muted">
+    <p>APEX — Supercar Intelligence · Built by Aditya</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('header nav .nav-bubble-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        document.querySelectorAll('header nav .nav-bubble-link').forEach((item) => {
+          item.classList.remove('garage-outline', 'text-limeaccent', 'font-semibold');
+        });
+        link.classList.add('garage-outline', 'text-limeaccent', 'font-semibold');
+        link.style.animation = 'none';
+        link.offsetHeight;
+        link.style.animation = '';
+      });
+    });
+  </script>
+</body>
+</html>
+
+        
