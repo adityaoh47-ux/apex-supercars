@@ -296,7 +296,7 @@
             </button>
           </div>
           <div id="filterCount" class="text-xs text-muted font-medium">
-            Showing 7 of 7 cars
+            Showing 8 of 8 cars
           </div>
         </div>
 
@@ -497,6 +497,34 @@
               </button>
             </div>
           </article>
+
+          <!-- Mercedes-Maybach GLS 600 -->
+          <article class="car car-card-alive group bg-panel border border-limeaccent/40 rounded-xl overflow-hidden transition-all duration-300 ease-out flex flex-col" style="animation-delay: 4.9s;" data-id="gls600" data-type="v8">
+            <div class="relative h-52 bg-[#202a35] overflow-hidden">
+              <img
+                src="GLS600.jpg"
+                alt="Mercedes-Maybach GLS 600"
+                loading="lazy"
+                class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                onerror="this.onerror=null; this.src='https://placehold.co/900x520/151e29/d7ff3f?text=Mercedes-Maybach+GLS+600';"
+              />
+              <span class="absolute top-3 left-3 bg-obsidian/80 backdrop-blur px-2.5 py-1 rounded text-[11px] font-extrabold tracking-widest uppercase text-limeaccent border border-line/60">
+                V8 · AWD
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold mb-1.5">Mercedes-Maybach GLS 600</h3>
+              <p class="text-muted text-sm mb-5 flex-1">An ultra-luxury flagship SUV powered by a 4.0L twin-turbo petrol V8 with 48V mild-hybrid assistance and first-class rear lounge seating.</p>
+              <div class="grid grid-cols-3 gap-2 pt-4 border-t border-line mb-4">
+                <div><b class="block text-base font-bold text-[#f4f7fb]">550 hp*</b><small class="text-[11px] text-muted">Petrol V8</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
+                <div><b class="block text-base font-bold text-[#f4f7fb]">4.9 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
+              </div>
+              <button type="button" data-compare-id="gls600" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                + Add to Compare
+              </button>
+            </div>
+          </article>
         </div>
 
         <p class="text-muted text-xs mt-5">
@@ -585,6 +613,7 @@
             <option value="valkyrie">Aston Martin Valkyrie</option>
             <option value="jesko">Koenigsegg Jesko</option>
             <option value="g63">Mercedes-AMG G 63</option>
+            <option value="gls600">Mercedes-Maybach GLS 600</option>
           </select>
         </div>
 
@@ -838,6 +867,19 @@
             { region: 'UK / Europe', value: '~£180k – £215k', note: 'Illustrative base range' },
             { region: 'UAE', value: '~AED 1.05M – 1.25M', note: 'Market & spec dependent' },
             { region: 'India', value: '~₹3.40 Cr – ₹3.80 Cr', note: 'Ex-showroom estimate (Dec 2026)' }
+          ]
+        },
+        gls600: {
+          name: 'Mercedes-Maybach GLS 600',
+          type: 'V8 · AWD (Mild-Hybrid)',
+          hp: '550 hp (557 PS)',
+          engine: '4.0L Twin-Turbo V8',
+          zero100: '4.9 s*',
+          prices: [
+            { region: 'USA', value: '~$178k – $215k', note: 'Before options & dealer fees' },
+            { region: 'UK / Europe', value: '~£175k – £210k', note: 'Illustrative base range' },
+            { region: 'UAE', value: '~AED 950k – 1.15M', note: 'Market & spec dependent' },
+            { region: 'India', value: '~₹2.92 Cr – ₹3.46 Cr', note: 'Ex-showroom estimate (Dec 2026)' }
           ]
         }
       };
