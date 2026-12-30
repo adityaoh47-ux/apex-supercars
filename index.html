@@ -169,6 +169,19 @@
       animation: priceCardEnter 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
+    /* Active engine sound pulse */
+    @keyframes soundPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(215, 255, 63, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(215, 255, 63, 0);
+      }
+    }
+    .sound-playing {
+      animation: soundPulse 1.4s ease-in-out infinite;
+    }
+
     /* Supercar Background Theme: Subtle Carbon Fiber Weave + Telemetry Grid + Ambient Showroom Glow */
     .supercar-bg {
       background-color: #080b10 !important;
@@ -272,7 +285,7 @@
             <div class="h-1 w-28 bg-gradient-to-r from-[#38bdf8] via-[#22d3ee] to-transparent rounded-full mt-2"></div>
           </div>
           <p class="text-muted text-sm sm:text-base max-w-md">
-            Quick profiles of iconic modern performance cars. Select any two or three cars to compare them side by side.
+            Quick profiles of iconic modern performance cars. Tap Engine Sound to hear them roar, or select any two or three cars to compare side by side.
           </p>
         </div>
 
@@ -327,9 +340,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="sf90" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="sf90.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="sf90" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -355,9 +373,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">6.5L V12</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="revuelto" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="revuelto.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="revuelto" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -383,9 +406,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">2.8 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="750s" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="750s.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="750s" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -411,9 +439,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L F6</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">3.2 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="gt3rs" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="gt3rs.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="gt3rs" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -439,9 +472,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">6.5L V12</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="valkyrie" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="valkyrie.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="valkyrie" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -467,9 +505,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">5.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">2.5 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="jesko" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="jesko.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="jesko" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -495,9 +538,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.4 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="g63" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="g63.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="g63" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -523,9 +571,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.0L V8</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">4.9 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="gls600" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="gls600.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="gls600" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
 
@@ -551,9 +604,14 @@
                 <div><b class="block text-base font-bold text-[#f4f7fb]">8.3L V16</b><small class="text-[11px] text-muted">Engine</small></div>
                 <div><b class="block text-base font-bold text-[#f4f7fb]">2.0 s*</b><small class="text-[11px] text-muted">0–100 km/h</small></div>
               </div>
-              <button type="button" data-compare-id="tourbillon" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
-                + Add to Compare
-              </button>
+              <div class="flex flex-col gap-2">
+                <button type="button" data-sound="tourbillon.mp3" aria-pressed="false" class="sound-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-obsidian/80 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  🔊 Engine Sound
+                </button>
+                <button type="button" data-compare-id="tourbillon" aria-pressed="false" class="compare-toggle w-full py-2.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-line bg-panel2 text-[#f4f7fb] hover:border-limeaccent hover:text-limeaccent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limeaccent">
+                  + Add to Compare
+                </button>
+              </div>
             </div>
           </article>
         </div>
@@ -929,7 +987,60 @@
         }
       };
 
-      // 3. Powertrain filters
+      // 3. Engine Sound Audio Player (plays one sound at a time)
+      const soundButtons = document.querySelectorAll('.sound-toggle');
+      const engineAudio = new Audio();
+      let activeSoundBtn = null;
+
+      function resetSoundButton(btn) {
+        if (!btn) return;
+        btn.setAttribute('aria-pressed', 'false');
+        btn.textContent = '🔊 Engine Sound';
+        btn.classList.remove('border-limeaccent', 'text-limeaccent', 'sound-playing', 'bg-limeaccent/10');
+        btn.classList.add('border-line', 'text-[#f4f7fb]', 'bg-obsidian/80');
+      }
+
+      engineAudio.addEventListener('ended', () => {
+        resetSoundButton(activeSoundBtn);
+        activeSoundBtn = null;
+      });
+
+      soundButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const file = btn.dataset.sound;
+          if (!file) return;
+
+          // If clicking the currently playing button, stop it
+          if (activeSoundBtn === btn && !engineAudio.paused) {
+            engineAudio.pause();
+            engineAudio.currentTime = 0;
+            resetSoundButton(btn);
+            activeSoundBtn = null;
+            return;
+          }
+
+          // Reset previous button if another car was playing
+          if (activeSoundBtn && activeSoundBtn !== btn) {
+            resetSoundButton(activeSoundBtn);
+          }
+
+          engineAudio.src = file;
+          engineAudio.currentTime = 0;
+          activeSoundBtn = btn;
+
+          btn.setAttribute('aria-pressed', 'true');
+          btn.textContent = '⏹ Stop Sound';
+          btn.classList.remove('border-line', 'text-[#f4f7fb]', 'bg-obsidian/80');
+          btn.classList.add('border-limeaccent', 'text-limeaccent', 'sound-playing', 'bg-limeaccent/10');
+
+          engineAudio.play().catch(() => {
+            resetSoundButton(btn);
+            activeSoundBtn = null;
+          });
+        });
+      });
+
+      // 4. Powertrain filters
       const filterButtons = document.querySelectorAll('.filter-btn');
       const carCards = document.querySelectorAll('#carsGrid .car');
       const filterCount = document.getElementById('filterCount');
@@ -962,7 +1073,7 @@
         });
       });
 
-      // 4. Add to Compare + Modal
+      // 5. Add to Compare + Modal
       let selectedCars = [];
       const compareBar = document.getElementById('compareBar');
       const compareBarText = document.getElementById('compareBarText');
@@ -1072,7 +1183,7 @@
         });
       }
 
-      // 5. Global Price View + Phone-style picker
+      // 6. Global Price View + Phone-style picker
       const modelSelect = document.getElementById('modelSelect');
       const modelSelectBtn = document.getElementById('modelSelectBtn');
       const modelSelectLabel = document.getElementById('modelSelectLabel');
